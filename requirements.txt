@@ -1,0 +1,7 @@
+# Tested target: Windows 11, Python 3.12
+# Install PyTorch (CPU build) first, see README, then run: pip install -r requirements.txt
+streamlit==1.40.2
+chromadb==1.0.20
+sentence-transformers==3.3.1
+pypdf==5.1.0
+python-docx==1.1.2

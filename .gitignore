@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and local settings
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Local databases and uploaded documents (private data)
+data/*
+!data/.gitkeep
+chroma_db/
+
+# Downloaded AI models
+models/
+*.gguf
+*.safetensors
+*.bin
+*.onnx
+
+# Editors and operating systems
+.idea/
+.DS_Store
+Thumbs.db
+*.zip
